@@ -39,24 +39,6 @@
 ## iOps keymaps and functionality table:
 <a href="https://imgur.com/TIbmIHa"><img src="https://i.imgur.com/IlZKy0J.png" title="iOps Keymap" /></a>
 
-## Ideas and support:
-BlenderArtists forum page 
-https://blenderartists.org/t/interactionops-iops/
 
-## Authors:
-Cyrill Vitkovskiy:
-https://www.artstation.com/furash
-
-Titus Lavrov:
-https://www.artstation.com/tituslvr
-Also check my page on gumroad: 
-https://gumroad.com/titus
-
-## Special thanks:
-For author of qBlocker
-https://gumroad.com/sanislovart
-
-jayanamgames youtube channel:
-https://www.youtube.com/user/jayanamgames
 
 Many thanks!
