@@ -33,9 +33,6 @@
   * Object/Edit mode (keymaps: F1)
   * Align object to cursor location (keymaps: F4)
 
-## Installation:
-- User preferences > Add-ons > Install from file…> select iOps.zip file.
-
 ## iOps keymaps and functionality table:
 <a href="https://imgur.com/TIbmIHa"><img src="https://i.imgur.com/IlZKy0J.png" title="iOps Keymap" /></a>
 
